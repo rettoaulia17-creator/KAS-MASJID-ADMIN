@@ -1,7 +1,7 @@
 {
-  "id": "/kas-masjid/",
-  "scope": "/kas-masjid/",
-  "start_url": "/kas-masjid/index.html",
+  "id": "/kas-masjid-admin/",
+  "scope": "/kas-masjid-admin/",
+  "start_url": "/kas-masjid-admin/index.html",
   "name": "KAS MASJID",
   "short_name": "KAS MASJID",
   "display": "standalone",
