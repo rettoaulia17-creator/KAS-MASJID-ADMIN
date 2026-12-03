@@ -1,14 +1,16 @@
 {
-  "id": "/kas-masjid-admin/",
-  "scope": "/kas-masjid-admin/",
-  "start_url": "/kas-masjid-admin/index.html",
+  "id": "/KAS-MASJID-ADMIN/",
+  "scope": "./",
+  "start_url": "./index.html",
   "name": "KAS MASJID",
   "short_name": "KAS MASJID",
+  "description": "Aplikasi kas masjid AL-HIDAYAH dan AL-MUKHLISIN",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#1b1431",
   "theme_color": "#1b1431",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
